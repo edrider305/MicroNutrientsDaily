@@ -1,0 +1,32 @@
+@import url("styles.css");
+@import url("header-footer.css");
+@import url("hero.css");
+
+.testimonial-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.9rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.testimonial-quote { font-size: 1.02rem; color: var(--navy); margin-bottom: 1.2rem; }
+.testimonial-quote::before { content: "\201C"; color: var(--green); font-size: 1.4em; }
+.testimonial-person { display: flex; align-items: center; gap: 0.8rem; }
+.avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--green-light);
+  color: var(--green-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.testimonial-person strong { display: block; font-size: 0.93rem; color: var(--navy); }
+.testimonial-person span { font-size: 0.82rem; color: var(--slate-light); }
+.rating { color: var(--green); font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 0.6rem; }

@@ -1,0 +1,59 @@
+@import url("styles.css");
+@import url("header-footer.css");
+@import url("hero.css");
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.blog-card .blog-thumb {
+  height: 170px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--green-light), var(--cream));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+.blog-thumb svg { width: 52px; height: 52px; color: var(--green-dark); }
+.blog-meta { font-size: 0.8rem; color: var(--slate-light); margin-bottom: 0.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap; font-weight: 600; }
+.blog-card h3 a { color: var(--navy); }
+.blog-card h3 a:hover { color: var(--green-dark); }
+.blog-card .read-more { margin-top: auto; padding-top: 1rem; font-weight: 800; font-size: 0.9rem; color: var(--green-dark); }
+
+.article-body { max-width: 72ch; margin-inline: auto; }
+.article-body h2 { margin-top: 2.2rem; margin-bottom: 0.9rem; }
+.article-body h3 { margin-top: 1.6rem; margin-bottom: 0.7rem; color: var(--green-dark); }
+.article-body p { margin-bottom: 1.1rem; font-size: 1.03rem; }
+.article-body ul,
+.article-body ol { margin-bottom: 1.1rem; padding-left: 1.4rem; color: var(--slate); }
+.article-body li { margin-bottom: 0.4rem; }
+.article-body blockquote {
+  border-left: 4px solid var(--green);
+  background: var(--cream);
+  padding: 1rem 1.4rem;
+  margin: 1.6rem 0;
+  font-style: italic;
+  color: var(--navy);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.article-hero-meta { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-top: 1.2rem; }
+.author-chip { display: flex; align-items: center; gap: 0.6rem; }
+
+.citation-list { counter-reset: citation; }
+.citation-list li {
+  counter-increment: citation;
+  position: relative;
+  padding-left: 2.2rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+  color: var(--slate);
+}
+.citation-list li::before {
+  content: "[" counter(citation) "]";
+  position: absolute;
+  left: 0;
+  color: var(--green-dark);
+  font-weight: 800;
+}
